@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retos Semana 9</title>
+</head>
+<body>
+    <h1>Abrir consola para ver ejercicios</h1>
+    <script>
+        const diametro = parseFloat(prompt("Ingrese el diámetro de la rueda (en metros):"));
+        const grosor = parseFloat(prompt("Ingrese el grosor de la rueda (en metros):"));
+
+
+        if (diametro > 1.4) {
+        console.log("La rueda es para un vehículo grande");
+        } else if (diametro > 0.8) {
+        console.log("La rueda es para un vehículo mediano");
+        } else {
+        console.log("La rueda es para un vehículo pequeño");
+        }
+
+        if (diametro > 1.4 && grosor < 0.4) {
+        console.log("El grosor para esta rueda es inferior al recomendado");
+        } else if (diametro > 0.8 && diametro <= 1.4 && grosor < 0.25) {
+        console.log("El grosor para esta rueda es inferior al recomendado");
+        }
+    </script>
+</body>
+</html>

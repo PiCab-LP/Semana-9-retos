@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retos Semana 9</title>
+</head>
+<body>
+    <h1>Abrir consola para ver ejercicios</h1>
+    <script>
+        const calificacion = parseInt(prompt("Ingrese una calificación del 1 al 10:"));
+
+        if (calificacion < 1 || calificacion > 10) {
+        console.log("Error: La calificación debe estar entre 1 y 10");
+        } else if (calificacion < 6) {
+        console.log("Reprobado");
+        } else if (calificacion >= 6 && calificacion <= 8) {
+        console.log("Regular");
+        } else if (calificacion === 9) {
+        console.log("Bien");
+        } else if (calificacion === 10) {
+        console.log("Excelente");
+        }
+    </script>
+</body>
+</html>

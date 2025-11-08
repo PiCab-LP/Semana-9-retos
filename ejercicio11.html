@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retos Semana 9</title>
+</head>
+<body>
+    <h1>Abrir consola para ver ejercicios</h1>
+    <script>
+        const nivel = prompt("¿Qué nivel desea? (Course/Carrera/Master):");
+        const beca = prompt("¿Tiene alguna beca? (Facebook/Google/Jesua/Ninguna):");
+
+        let precioMensual = 0;
+        let duracion = 0;
+
+        if (nivel === "Course") {
+        precioMensual = 4999;
+        duracion = 2;
+        } else if (nivel === "Carrera") {
+        precioMensual = 3999;
+        duracion = 6;
+        } else if (nivel === "Master") {
+        precioMensual = 2999;
+        duracion = 12;
+        }
+
+        if (beca === "Facebook") {
+        precioMensual = precioMensual * 0.80;
+        } else if (beca === "Google") {
+        precioMensual = precioMensual * 0.85;
+        } else if (beca === "Jesua") {
+        precioMensual = precioMensual * 0.50;
+        }
+
+        const precioTotal = precioMensual * duracion;
+
+        console.log("Precio mensual:", precioMensual, "MXN");
+        console.log("Total a pagar:", precioTotal, "MXN");
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retos Semana 9</title>
+</head>
+<body>
+    <h1>Abrir consola para ver ejercicios</h1>
+    <script>
+        function funcionArray(arr1, arr2) {
+        const unidos = [...arr1, ...arr2];
+        const multiplicados = [];
+        
+        for (let num of unidos) {
+            multiplicados.push(num * 2);
+        }
+        
+        return multiplicados;
+        }
+
+        const resultado5 = funcionArray([2, 5, 2], [1, 5, 3]);
+        console.log("Resultado:", resultado5);
+    </script>
+</body>
+</html>

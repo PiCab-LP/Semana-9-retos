@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retos Semana 9</title>
+</head>
+<body>
+    <h1>Abrir consola para ver ejercicios</h1>
+    <script>
+        const topping = prompt("¿Qué topping desea? (oreo/kitkat/brownie):").toLowerCase();
+
+        let precioHelado = 50;
+
+        if (topping === "oreo") {
+        precioHelado += 10;
+        console.log("Total a pagar:", precioHelado, "MXN");
+        } else if (topping === "kitkat") {
+        precioHelado += 15;
+        console.log("Total a pagar:", precioHelado, "MXN");
+        } else if (topping === "brownie") {
+        precioHelado += 20;
+        console.log("Total a pagar:", precioHelado, "MXN");
+        } else {
+        console.log("No tenemos este topping, lo sentimos.");
+        console.log("Precio del helado sin topping:", precioHelado, "MXN");
+        }
+    </script>
+</body>
+</html>

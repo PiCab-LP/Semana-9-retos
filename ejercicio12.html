@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retos Semana 9</title>
+</head>
+<body>
+    <h1>Abrir consola para ver ejercicios</h1>
+    <script>
+        const tipoVehiculo = prompt("Tipo de vehículo (coche/moto/autobús):").toLowerCase();
+        const kmRecorridos = parseFloat(prompt("Kilómetros recorridos:"));
+        const litrosConsumidos = parseFloat(prompt("Litros consumidos:"));
+
+        let precioKm = 0;
+        let extraLitros = 0;
+
+        if (tipoVehiculo === "coche") {
+        precioKm = 0.20;
+        } else if (tipoVehiculo === "moto") {
+        precioKm = 0.10;
+        } else if (tipoVehiculo === "autobús") {
+        precioKm = 0.5;
+        }
+
+        if (litrosConsumidos > 0 && litrosConsumidos <= 100) {
+        extraLitros = 5;
+        } else if (litrosConsumidos > 100) {
+        extraLitros = 10;
+        }
+
+        const totalPagar = (precioKm * kmRecorridos) + extraLitros;
+
+        console.log("Reto 12 - Cálculo de viaje:");
+        console.log("Total a pagar:", totalPagar, "soles");
+    </script>
+</body>
+</html>
